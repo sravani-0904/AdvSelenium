@@ -1,1 +1,15 @@
-/target/
+# Compiled class files and Maven output
+target/
+*.class
+
+# TestNG & Extent/Allure generated reports
+test-output/
+allure-results/
+allure-report/
+
+# IDE files
+.idea/
+*.iml
+.settings/
+.classpath
+.project
